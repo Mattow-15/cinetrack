@@ -1,17 +1,40 @@
-# cinetrack
+# CineTrack 🎬
 
-A new Flutter project.
+Application mobile Flutter pour rechercher des films, gérer sa liste « à voir » et suivre ce qu'on a vu.
 
-## Getting Started
+> 🚧 Projet d'apprentissage en cours de développement. Pour l'instant, l'application affiche un écran d'accueil simple.
 
-This project is a starting point for a Flutter application.
+<img src="docs/accueil.png" alt="Écran d'accueil de CineTrack" width="260">
 
-A few resources to get you started if this is your first Flutter project:
+## Avancement
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- [x] Création du projet, thème sombre et premier test automatique
+- [ ] Grille de films (données fictives)
+- [ ] Recherche de films avec l'API TMDB
+- [ ] Listes « à voir » et « vu », avec notes, enregistrées sur le téléphone
+- [ ] Statistiques de visionnage
+- [ ] Compte utilisateur et synchronisation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies
+
+- [Flutter](https://flutter.dev) et Dart
+- Material Design (`material_ui`)
+- Plateforme testée : Android 16 (émulateur). Le projet contient aussi la cible iOS, pas encore testée.
+
+## Lancer le projet
+
+Prérequis : Flutter installé, et un émulateur ou un téléphone Android connecté.
+
+```bash
+git clone https://github.com/Mattow-15/cinetrack.git
+cd cinetrack
+flutter pub get
+flutter run
+```
+
+## Vérifier le code
+
+```bash
+flutter analyze
+flutter test
+```
